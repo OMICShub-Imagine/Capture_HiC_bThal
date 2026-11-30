@@ -1,5 +1,7 @@
 # Molecular mechanisms underlying persistence of fetal hemoglobin associated with large deletions in the β-globin locus
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24680226.svg)](https://doi.org/10.5281/zenodo.24680226)
+
 Code accompanying capture Hi-C analysis of the human β-globin locus (*HBB* cluster, chr11) in β-thalassemia cell lines carrying engineered 7.4 kb deletions and inversions near *HBB*. The experiments ask how large cis-regulatory edits reshape 3D chromatin organization and whether those changes relate to persistent fetal hemoglobin (HbF) expression.
 
 This repository focuses on data processing: from merged alignment files through contact-pair extraction, matrix building, QC, and DpnII fragment–level contact counts in the capture window. Some scripts to generate plots are included but optional; they are not required to reproduce the core processed data.
@@ -189,10 +191,11 @@ pip install pysam cooler pairtools bioframe numpy pandas cooltools matplotlib
 | Resource | Persistent identifier |
 |----------|------------------------|
 | **Capture Hi-C data** (processed matrices and related files) | [10.5281/zenodo.21809726](https://doi.org/10.5281/zenodo.21809726) |
-| **This analysis code** (version used in the manuscript) | Zenodo DOI for [release v1.0.0](https://github.com/OMICShub-Imagine/Capture_HiC_bThal/releases/tag/v1.0.0) |
+| **This analysis code** (archived release **v1.0.1**) | [10.5281/zenodo.24680226](https://doi.org/10.5281/zenodo.24680226) |
+| **All code versions (concept DOI)** | [10.5281/zenodo.24680225](https://doi.org/10.5281/zenodo.24680225) |
 | **Development repository** | [github.com/OMICShub-Imagine/Capture_HiC_bThal](https://github.com/OMICShub-Imagine/Capture_HiC_bThal) |
 
-Reproduce the archived version: clone the repository and check out tag `v1.0.0`, or download the release source archive from GitHub or Zenodo.
+Reproduce the archived version: download [Zenodo record 24680226](https://zenodo.org/records/24680226), or clone the repository and check out tag [`v1.0.1`](https://github.com/OMICShub-Imagine/Capture_HiC_bThal/releases/tag/v1.0.1).
 
 ---
 
@@ -201,6 +204,8 @@ Reproduce the archived version: clone the repository and check out tag `v1.0.0`,
 If you use this code, please cite the accompanying manuscript:
 
 **Felix et al. (2026).** *Molecular mechanisms underlying persistence of fetal hemoglobin associated with large deletions in the β-globin locus.*
+
+Also cite the archived code (v1.0.1): https://doi.org/10.5281/zenodo.24680226
 
 ---
 
