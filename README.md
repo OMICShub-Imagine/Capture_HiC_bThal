@@ -202,8 +202,6 @@ If you use this code, please cite the accompanying manuscript:
 
 **Felix et al. (2026).** *Molecular mechanisms underlying persistence of fetal hemoglobin associated with large deletions in the β-globin locus.*
 
-Also cite the **version-specific Zenodo DOI** for the release you used (see `CITATION.cff` and the Zenodo record linked from [Releases](https://github.com/OMICShub-Imagine/Capture_HiC_bThal/releases)).
-
 ---
 
 ## Contact
