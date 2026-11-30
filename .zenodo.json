@@ -1,0 +1,44 @@
+{
+  "title": "Capture Hi-C analysis code — human beta-globin locus (Felix et al.)",
+  "description": "Software accompanying Felix et al.: Capture Hi-C processing from merged BAMs through contact matrices and DpnII fragment-level counts at the HBB locus (hg38). Processed data are deposited separately on Zenodo (DOI 10.5281/zenodo.21809726).",
+  "license": "cc-by-4.0",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Felix, Tristan",
+      "affiliation": "Institut des Maladies Génétiques Imagine",
+      "orcid": "0000-0002-5331-3153"
+    },
+    {
+      "name": "Haddad, Nathan",
+      "affiliation": "Institut des Maladies Génétiques Imagine"
+    },
+    {
+      "name": "Puig Lombardi, Emilia",
+      "affiliation": "Institut Imagine",
+      "orcid": "0000-0001-6387-8740"
+    },
+    {
+      "name": "Loda, Agnese",
+      "orcid": "0000-0001-8109-128X"
+    },
+    {
+      "name": "Soler, Eric",
+      "affiliation": "IGMM - Institute of Molecular Genetics of Montpellier",
+      "orcid": "0000-0003-0521-7463"
+    },
+    {
+      "name": "Miccio, Annarita",
+      "affiliation": "Inserm",
+      "orcid": "0000-0002-3409-9665"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "relation": "isSupplementedBy",
+      "identifier": "10.5281/zenodo.21809726",
+      "resource_type": "dataset",
+      "scheme": "doi"
+    }
+  ]
+}
